@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Latihan 3 Web</title>
+
+<style>
+body{
+    font-family: Arial;
+    background-color:#f5f7fa;
+    margin:0;
+}
+
+header{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+}
+
+td{
+    padding:20px;
+    text-align:center;
+}
+
+img{
+    border-radius:10px;
+}
+
+.section{
+    background:white;
+    padding:20px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+.link a{
+    margin:10px;
+    display:inline-block;
+    text-decoration:none;
+    padding:10px 15px;
+    background:#3498db;
+    color:white;
+    border-radius:5px;
+}
+
+.link a:hover{
+    background:#2980b9;
+}
+
+.news{
+    text-align:justify;
+    line-height:1.6;
+}
+
+.bookmark{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+}
+
+.bookmark a{
+    background:#e74c3c;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+    border-radius:5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Latihan 3 HTML</h1>
+<p>Image, Image Map, Hyperlink, dan Bookmark</p>
+</header>
+
+<div class="container">
+
+<!-- 1. Gambar dengan table layout -->
+
+<table border="1">
+<tr>
+<td>
+<h2>Foto 1</h2>
+<img src="images/foto1.jpg" width="400">
+<p>Contoh gambar menggunakan layout table</p>
+</td>
+</tr>
+</table>
+
+
+<!-- 2. Image Map -->
+
+<div class="section">
+
+<h2>Image Map</h2>
+<p>Klik area tertentu pada gambar:</p>
+
+<img src="images/foto2.jpg" width="500" usemap="#gambarMap">
+
+<map name="gambarMap">
+
+<area shape="rect"
+coords="50,50,200,200"
+href="https://pnj.ac.id"
+target="_blank"
+alt="PNJ">
+
+<area shape="circle"
+coords="350,150,80"
+href="https://www.w3schools.com"
+target="_blank"
+alt="W3Schools">
+
+</map>
+
+</div>
+
+
+<!-- 3. Hyperlink target -->
+
+<div class="section">
+
+<h2>Contoh Hyperlink</h2>
+
+<div class="link">
+
+<a href="https://www.wikipedia.org" target="_blank">
+Buka Wikipedia (_blank)
+</a>
+
+<a href="https://www.bbc.com" target="_self">
+Buka BBC (_self)
+</a>
+
+<a href="https://www.cnn.com" target="_parent">
+Buka CNN (_parent)
+</a>
+
+</div>
+
+</div>
+
+
+<!-- 4. Bookmark -->
+
+<div class="section">
+
+<h2>Bookmark Navigasi</h2>
+
+<a href="#berita1">Berita 1</a> |
+<a href="#berita2">Berita 2</a> |
+<a href="#berita3">Berita 3</a>
+
+</div>
+
+
+<div class="section news">
+
+<h2 id="berita1">Berita Teknologi</h2>
+
+<p>
+Perkembangan teknologi saat ini semakin pesat. Berbagai inovasi muncul setiap tahun,
+mulai dari kecerdasan buatan, Internet of Things, hingga perkembangan komputasi awan.
+Teknologi ini membantu banyak sektor seperti pendidikan, kesehatan, transportasi,
+dan industri.
+</p>
+
+<p>
+Dengan adanya transformasi digital, banyak perusahaan mulai mengubah sistem kerja
+menjadi lebih modern. Penggunaan teknologi juga meningkatkan efisiensi dan
+produktivitas kerja.
+</p>
+
+<p>
+Namun demikian, perkembangan teknologi juga menimbulkan tantangan baru seperti
+keamanan data dan privasi pengguna.
+</p>
+
+
+<h2 id="berita2">Berita Pendidikan</h2>
+
+<p>
+Dunia pendidikan juga mengalami perubahan besar dengan adanya teknologi digital.
+Sistem pembelajaran kini tidak hanya dilakukan secara tatap muka tetapi juga
+menggunakan platform online.
+</p>
+
+<p>
+Mahasiswa dapat mengakses berbagai sumber belajar seperti jurnal, video pembelajaran,
+dan kursus daring dari berbagai universitas di dunia.
+</p>
+
+<p>
+Hal ini membuat akses pendidikan menjadi lebih luas dan fleksibel.
+</p>
+
+
+<h2 id="berita3">Berita Dunia</h2>
+
+<p>
+Perkembangan dunia global terus berubah dengan cepat. Kerjasama antar negara
+dalam bidang ekonomi, teknologi, dan lingkungan menjadi semakin penting.
+</p>
+
+<p>
+Banyak negara juga mulai berfokus pada pembangunan berkelanjutan untuk menjaga
+keseimbangan antara pertumbuhan ekonomi dan kelestarian lingkungan.
+</p>
+
+<p>
+Isu perubahan iklim dan energi terbarukan menjadi topik utama yang dibahas
+di berbagai forum internasional.
+</p>
+
+</div>
+
+</div>
+
+<div class="bookmark">
+<a href="#top">↑ Ke Atas</a>
+</div>
+
+</body>
+</html>
